@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ajuda</title>
+  <!-- Adicione o link para o Bootstrap -->
+  <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+ <link rel="stylesheet" href="style5.css">
+</head>
+<style>
+    body {
+        background-color: lightblue; /* Altere essa cor para a cor desejada */
+    }
+	
+footer h5 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+footer p, footer ul, footer li {
+    font-size: 1rem;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+footer .container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+footer .row {
+    display: flex;
+    justify-content: space-between;
+}
+
+footer .list-unstyled {
+    padding-left: 0;
+    list-style: none;
+}
+</style>
+
+<header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark" "background-color :#FFFFFF" >
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html"> </a>
+				<img src="logo.png" alt="Logo" width:"50" height="50px">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Pagina Principal</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="jogos.html">Jogos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pagina_informaçoes.html">Pagina Sobre o Zé </a>
+                        </li>
+						<li class="nav-item">
+                            <a class="nav-link" href="Multimedia.html">Multimedia</a>
+                        </li>
+						
+                        <li class="nav-item">
+                            <a class="nav-link active" href="ajuda2.html">Ajuda</a>
+                        </li>
+						<li class="nav-item">
+                            <a class="nav-link" href="login teste.html">Login</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+	
+<body>
+  <div class="container">
+    <h2>Contacta-nos</h2>
+    <form>
+      <div class="form-group">
+        <label for="name">Nome:</label>
+        <input type="text" class="form-control" id="name" placeholder="Insira o seu nome" required>
+      </div>
+      <div class="form-group">
+        <label for="email">Email:</label>
+        <input type="email" class="form-control" id="email" placeholder="Insira o seu email" required>
+      </div>
+      <div class="form-group">
+        <label for="message">Mensagem:</label>
+        <textarea class="form-control" id="message" rows="5" placeholder="Escreva a sua mensagem" required></textarea>
+      </div>
+	  <a href="comprafinal.html" class="btn btn-primary">Enviar</a>    </form>
+
+  </div>
+<section id="map" class="container">
+    <h2 class="mb-4">Google Maps</h2>
+    <div class="embed-responsive embed-responsive-16by9">
+        <iframe class="embed-responsive-item" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3047.128536514054!2d-7.492279000000001!3d39.816301999999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1a715ac1dc0373%3A0x98316cfb1214a7d1!2sEscola%20Superior%20de%20Tecnologia%20de%20Castelo%20Branco!5e0!3m2!1spt-PT!2spt!4v1646920865620!5m2!1spt-PT!2spt" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+</section>
+<section id="social" class="container">
+    <h2 class="mb-4">Redes Sociais</h2>
+    <ul class="list-unstyled d-flex justify-content-center align-items-center p-0">
+        <li ><a href="https://www.facebook.com" target="_blank" class="text-decoration-none text-primary"><img src="facebook.png" alt="Facebook" style="width: 25%;"></a></li>
+        <li ><a href="https://www.twitter.com" target="_blank" class="text-decoration-none text-primary"><img src="twitter.png" alt="Twitter" style="width: 25%;"></a></li>
+        <li><a href="https://www.instagram.com" target="_blank" class="text-decoration-none text-primary"><img src="instagram.png" alt="Instagram" style="width: 25%;"></a></li>
+    </ul>
+</section>
+
+
+
+<section id="contacts" class="container">
+    <h2 class="mb-4">Contactos</h2>
+    <p class="mb-1">Telefone: (11)1234-5678</p>
+    <p class="mb-1">Email: contato@gamenest.com</p>
+    <p class="mb-0">Endereço: Rua dos Gamers,123,Alter do Chao,Portalegre</p>
+</section>
+ 
+  
+</body>
+
+    <footer class="bg-dark text-white pt-4 pb-4 mt-4">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Sobre Nós</h5>
+                    <p>GameNest é o refúgio perfeito para gamers de todas as idades. Oferecemos uma vasta gama de jogos emocionantes e inovadores.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Links Úteis</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white">Página Principal</a></li>
+                        <li><a href="jogos.html" class="text-white">Jogos</a></li>
+                        <li><a href="pagina_informaçoes.html" class="text-white">Sobre o Zé</a></li>
+                        <li><a href="ajuda2.html" class="text-white">Ajuda</a></li>
+                        <li><a href="login teste.html" class="text-white">Login</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Contato</h5>
+                    <p>Email: contato@gamenest.com</p>
+                    <p>Telefone: (11) 1234-5678</p>
+                    <p>Endereço: Rua dos Gamers, 123, Alter do Chão, Portalegre</p>
+                </div>
+            </div>
+            <div class="mt-3">
+                <p>&copy; 2024 GameNest. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</html>

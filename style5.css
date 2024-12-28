@@ -1,0 +1,36 @@
+/* Estilo para o mapa */
+.map {
+    margin-bottom: 30px; /* Espaçamento inferior */
+}
+
+/* Estilo para as redes sociais */
+.social ul {
+    list-style: none; /* Remover os marcadores de lista */
+    padding: 0; /* Remover o espaçamento interno */
+}
+
+.social li {
+    margin-bottom: 10px; /* Espaçamento inferior entre os itens */
+}
+
+.social a {
+    text-decoration: none; /* Remover sublinhado dos links */
+    color: #007bff; /* Cor dos links */
+}
+
+.social a:hover {
+    text-decoration: underline; /* Sublinhar o link ao passar o mouse */
+}
+
+/* Estilo para os contactos */
+.contacts p {
+    margin-bottom: 10px; /* Espaçamento inferior entre os parágrafos */
+}
+
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);

@@ -1,0 +1,31 @@
+ .h1 {
+  padding:90px;
+  margin-top: 150px;
+ }
+
+.body {
+        background-color: lightblue; /* Altere essa cor para a cor desejada */
+    }
+.body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+	background-color: #ED17A6 ;
+}
+
+.jumbotron {
+    background-color: #ED17A6q;
+    padding:2em;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.container {
+    padding: 2em;
+}
+
+.footer {
+    padding: 3em;
+    clear: both;
+}
+

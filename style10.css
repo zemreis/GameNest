@@ -1,0 +1,44 @@
+.body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    background-image: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%);
+}
+
+.container {
+    text-align: center;
+}
+
+.h1 {
+    font-size: 5em;
+    color: #333;
+    margin-bottom: 30px;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    text-shadow: 2px 2px 4px #000000;
+    position: relative;
+}
+
+.confetti {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 200px;
+    height: 100px;
+    background-image: url('https://media.giphy.com/media/12kGDhH0PuEDLW/giphy.gif');
+    background-size: cover;
+    animation: confetti 5s infinite;
+}
+
+@keyframes confetti {
+    0% {
+        transform: translateY(-100%);
+    }
+    100% {
+        transform: translateY(100%);
+    }
+}
